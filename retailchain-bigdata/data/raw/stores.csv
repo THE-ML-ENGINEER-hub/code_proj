@@ -1,0 +1,501 @@
+store_id,store_name,region,city,store_type,manager_name,opening_year,store_size_sqm,num_employees,active_status
+S0001,RetailChain Store 1,East,Norwich,Online Fulfilment,John Smith,2013,2348,80,No
+S0002,RetailChain Store 2,North,Manchester,Mall,Michael Johnson,2008,1067,57,Yes
+S0003,RetailChain Store 3,West,Exeter,Retail Park,John Smith,2003,935,71,Yes
+S0004,RetailChain Store 4,North,Manchester,High Street,John Smith,2018,3592,13,No
+S0005,RetailChain Store 5,South,Southampton,Online Fulfilment,Michael Johnson,2012,4683,5,No
+S0006,RetailChain Store 6,East,Cambridge,Online Fulfilment,Emma Brown,2021,4048,47,No
+S0007,RetailChain Store 7,West,Bath,Online Fulfilment,Sarah Taylor,2008,2049,27,Yes
+S0008,RetailChain Store 8,North,Manchester,High Street,Michael Johnson,2012,3827,60,No
+S0009,RetailChain Store 9,North,Liverpool,Online Fulfilment,David Wilson,2020,1923,27,No
+S0010,RetailChain Store 10,West,Bath,High Street,John Smith,2010,2226,41,No
+S0011,RetailChain Store 11,South,Brighton,Online Fulfilment,Sarah Taylor,2000,4146,72,Yes
+S0012,RetailChain Store 12,West,Bath,Retail Park,David Wilson,2014,3588,73,No
+S0013,RetailChain Store 13,South,London,Mall,John Smith,2014,4891,55,Yes
+S0014,RetailChain Store 14,East,Cambridge,Retail Park,Sarah Taylor,2019,1754,5,Yes
+S0015,RetailChain Store 15,West,Bristol,Mall,David Wilson,2011,2815,41,No
+S0016,RetailChain Store 16,East,Ipswich,Online Fulfilment,Sarah Taylor,2002,2700,67,No
+S0017,RetailChain Store 17,South,Southampton,Retail Park,David Wilson,2008,5000,25,No
+S0018,RetailChain Store 18,West,Bristol,Online Fulfilment,Michael Johnson,2010,1837,48,No
+S0019,RetailChain Store 19,East,Norwich,High Street,John Smith,2010,832,51,Yes
+S0020,RetailChain Store 20,East,Ipswich,Mall,David Wilson,2001,1342,70,Yes
+S0021,RetailChain Store 21,South,Brighton,High Street,Sarah Taylor,2013,2375,45,Yes
+S0022,RetailChain Store 22,South,London,Mall,David Wilson,2021,4076,65,No
+S0023,RetailChain Store 23,South,Brighton,Online Fulfilment,Sarah Taylor,2016,3048,52,No
+S0024,RetailChain Store 24,East,Ipswich,Mall,Emma Brown,2013,1571,49,No
+S0025,RetailChain Store 25,West,Exeter,Mall,Michael Johnson,2004,4111,69,Yes
+S0026,RetailChain Store 26,North,Leeds,Retail Park,Sarah Taylor,2007,2419,77,No
+S0027,RetailChain Store 27,East,Norwich,Online Fulfilment,David Wilson,2007,3827,57,Yes
+S0028,RetailChain Store 28,South,Southampton,Online Fulfilment,Sarah Taylor,2018,2660,20,No
+S0029,RetailChain Store 29,South,London,Online Fulfilment,Emma Brown,2021,2682,36,Yes
+S0030,RetailChain Store 30,North,Liverpool,High Street,Sarah Taylor,2009,4373,10,Yes
+S0031,RetailChain Store 31,South,London,Mall,John Smith,2004,3446,49,Yes
+S0032,RetailChain Store 32,East,Norwich,High Street,John Smith,2007,1797,11,Yes
+S0033,RetailChain Store 33,East,Norwich,High Street,Emma Brown,2008,2809,13,No
+S0034,RetailChain Store 34,North,Leeds,Mall,Michael Johnson,2007,2823,14,Yes
+S0035,RetailChain Store 35,East,Ipswich,High Street,John Smith,2018,1836,21,Yes
+S0036,RetailChain Store 36,West,Bath,Online Fulfilment,Emma Brown,2009,3677,55,No
+S0037,RetailChain Store 37,West,Exeter,High Street,Michael Johnson,2000,1802,18,No
+S0038,RetailChain Store 38,West,Bath,High Street,Emma Brown,2014,3626,8,Yes
+S0039,RetailChain Store 39,North,Leeds,Online Fulfilment,Sarah Taylor,2012,2146,12,Yes
+S0040,RetailChain Store 40,East,Ipswich,Retail Park,David Wilson,2004,1310,16,Yes
+S0041,RetailChain Store 41,North,Leeds,High Street,Sarah Taylor,2018,2289,71,Yes
+S0042,RetailChain Store 42,North,Liverpool,High Street,David Wilson,2018,2436,37,No
+S0043,RetailChain Store 43,West,Exeter,Mall,Michael Johnson,2022,2117,67,Yes
+S0044,RetailChain Store 44,East,Cambridge,Retail Park,Michael Johnson,2011,822,58,Yes
+S0045,RetailChain Store 45,East,Cambridge,Retail Park,Michael Johnson,2000,851,9,Yes
+S0046,RetailChain Store 46,South,Brighton,Retail Park,Emma Brown,2019,1829,30,No
+S0047,RetailChain Store 47,South,London,High Street,Sarah Taylor,2010,2863,55,No
+S0048,RetailChain Store 48,North,Manchester,Retail Park,David Wilson,2019,3102,74,No
+S0049,RetailChain Store 49,South,Brighton,Mall,Emma Brown,2006,4779,58,No
+S0050,RetailChain Store 50,West,Exeter,Online Fulfilment,Sarah Taylor,2007,3284,74,No
+S0051,RetailChain Store 51,East,Ipswich,Mall,John Smith,2015,781,55,No
+S0052,RetailChain Store 52,West,Bristol,High Street,John Smith,2015,4077,40,No
+S0053,RetailChain Store 53,North,Leeds,Mall,Sarah Taylor,2014,4830,28,No
+S0054,RetailChain Store 54,West,Bristol,Online Fulfilment,John Smith,2014,2385,62,No
+S0055,RetailChain Store 55,East,Norwich,High Street,John Smith,2016,3674,54,Yes
+S0056,RetailChain Store 56,North,Liverpool,High Street,Emma Brown,2021,1438,21,No
+S0057,RetailChain Store 57,West,Bristol,Mall,Emma Brown,2001,4398,51,No
+S0058,RetailChain Store 58,West,Bristol,High Street,Emma Brown,2021,540,9,No
+S0059,RetailChain Store 59,East,Cambridge,Online Fulfilment,John Smith,2022,3304,37,No
+S0060,RetailChain Store 60,West,Bristol,Mall,David Wilson,2019,975,65,Yes
+S0061,RetailChain Store 61,South,Brighton,Retail Park,David Wilson,2009,2557,12,No
+S0062,RetailChain Store 62,South,London,High Street,John Smith,2019,4424,76,No
+S0063,RetailChain Store 63,North,Leeds,Mall,Michael Johnson,2002,3483,13,No
+S0064,RetailChain Store 64,North,Leeds,Mall,David Wilson,2009,3780,64,Yes
+S0065,RetailChain Store 65,West,Exeter,Online Fulfilment,Michael Johnson,2012,1809,62,No
+S0066,RetailChain Store 66,South,London,Mall,David Wilson,2007,2039,25,Yes
+S0067,RetailChain Store 67,South,Brighton,Retail Park,David Wilson,2003,4440,37,Yes
+S0068,RetailChain Store 68,East,Cambridge,Mall,Emma Brown,2004,981,55,Yes
+S0069,RetailChain Store 69,West,Exeter,Online Fulfilment,John Smith,2004,4048,29,No
+S0070,RetailChain Store 70,East,Cambridge,Online Fulfilment,Sarah Taylor,2009,1514,44,Yes
+S0071,RetailChain Store 71,South,Brighton,Mall,John Smith,2006,1229,13,No
+S0072,RetailChain Store 72,South,London,Mall,Emma Brown,2010,3307,21,No
+S0073,RetailChain Store 73,North,Leeds,High Street,Emma Brown,2012,1726,78,No
+S0074,RetailChain Store 74,West,Exeter,High Street,Sarah Taylor,2009,2429,16,No
+S0075,RetailChain Store 75,North,Liverpool,Retail Park,Michael Johnson,2011,1240,23,Yes
+S0076,RetailChain Store 76,East,Norwich,Retail Park,Sarah Taylor,2019,4550,50,Yes
+S0077,RetailChain Store 77,East,Cambridge,High Street,Michael Johnson,2014,1881,19,Yes
+S0078,RetailChain Store 78,South,Brighton,Mall,Michael Johnson,2022,2728,80,Yes
+S0079,RetailChain Store 79,East,Norwich,High Street,John Smith,2007,2570,46,Yes
+S0080,RetailChain Store 80,North,Liverpool,Online Fulfilment,Emma Brown,2001,1132,45,No
+S0081,RetailChain Store 81,North,Liverpool,High Street,Emma Brown,2007,3731,75,No
+S0082,RetailChain Store 82,South,London,Online Fulfilment,Emma Brown,2004,4563,48,Yes
+S0083,RetailChain Store 83,South,Brighton,Online Fulfilment,David Wilson,2004,4541,50,Yes
+S0084,RetailChain Store 84,West,Exeter,High Street,Emma Brown,2002,1528,7,Yes
+S0085,RetailChain Store 85,North,Liverpool,Mall,Michael Johnson,2015,3402,14,No
+S0086,RetailChain Store 86,North,Liverpool,Mall,Michael Johnson,2017,1287,69,Yes
+S0087,RetailChain Store 87,West,Exeter,Retail Park,Michael Johnson,2001,972,59,No
+S0088,RetailChain Store 88,West,Bristol,Retail Park,Emma Brown,2007,1081,41,Yes
+S0089,RetailChain Store 89,East,Cambridge,Mall,Emma Brown,2016,2231,28,Yes
+S0090,RetailChain Store 90,West,Bath,Retail Park,David Wilson,2017,4185,8,No
+S0091,RetailChain Store 91,North,Leeds,Mall,Michael Johnson,2004,2389,15,Yes
+S0092,RetailChain Store 92,South,London,Mall,Sarah Taylor,2022,2988,18,Yes
+S0093,RetailChain Store 93,North,Leeds,High Street,Michael Johnson,2009,1728,51,Yes
+S0094,RetailChain Store 94,North,Liverpool,High Street,Michael Johnson,2012,1397,41,No
+S0095,RetailChain Store 95,East,Ipswich,Mall,John Smith,2019,639,76,Yes
+S0096,RetailChain Store 96,North,Liverpool,Online Fulfilment,David Wilson,2013,3912,74,Yes
+S0097,RetailChain Store 97,East,Norwich,Mall,Emma Brown,2017,1035,6,No
+S0098,RetailChain Store 98,West,Exeter,Retail Park,Sarah Taylor,2002,1232,65,Yes
+S0099,RetailChain Store 99,East,Ipswich,Mall,Sarah Taylor,2005,4617,80,No
+S0100,RetailChain Store 100,North,Liverpool,High Street,David Wilson,2019,3072,67,No
+S0101,RetailChain Store 101,West,Bath,High Street,David Wilson,2009,2507,58,Yes
+S0102,RetailChain Store 102,North,Leeds,Mall,Michael Johnson,2001,2024,33,No
+S0103,RetailChain Store 103,East,Cambridge,Mall,Sarah Taylor,2007,2320,26,Yes
+S0104,RetailChain Store 104,North,Manchester,Mall,John Smith,2010,593,32,No
+S0105,RetailChain Store 105,North,Manchester,Online Fulfilment,Michael Johnson,2003,1223,66,No
+S0106,RetailChain Store 106,West,Bath,High Street,Emma Brown,2020,526,68,Yes
+S0107,RetailChain Store 107,East,Norwich,Online Fulfilment,David Wilson,2013,580,45,Yes
+S0108,RetailChain Store 108,West,Bath,Retail Park,Sarah Taylor,2022,2035,57,No
+S0109,RetailChain Store 109,East,Norwich,Mall,Michael Johnson,2018,4491,8,No
+S0110,RetailChain Store 110,East,Cambridge,High Street,Michael Johnson,2016,2362,62,Yes
+S0111,RetailChain Store 111,North,Leeds,Retail Park,Michael Johnson,2013,634,19,Yes
+S0112,RetailChain Store 112,North,Liverpool,High Street,David Wilson,2019,2125,45,No
+S0113,RetailChain Store 113,South,London,Retail Park,David Wilson,2022,3577,19,No
+S0114,RetailChain Store 114,East,Norwich,Retail Park,John Smith,2015,4855,77,No
+S0115,RetailChain Store 115,South,Brighton,Retail Park,John Smith,2014,1239,13,Yes
+S0116,RetailChain Store 116,East,Ipswich,High Street,Michael Johnson,2022,2799,51,No
+S0117,RetailChain Store 117,West,Bristol,Retail Park,Sarah Taylor,2010,2622,39,Yes
+S0118,RetailChain Store 118,East,Norwich,Online Fulfilment,Sarah Taylor,2000,2034,55,Yes
+S0119,RetailChain Store 119,North,Leeds,Retail Park,Emma Brown,2013,515,52,No
+S0120,RetailChain Store 120,East,Norwich,Mall,John Smith,2019,1139,6,Yes
+S0121,RetailChain Store 121,North,Liverpool,High Street,Michael Johnson,2019,3220,76,Yes
+S0122,RetailChain Store 122,West,Bath,Online Fulfilment,Sarah Taylor,2020,3272,39,No
+S0123,RetailChain Store 123,North,Liverpool,Retail Park,Michael Johnson,2007,2489,29,Yes
+S0124,RetailChain Store 124,North,Manchester,Retail Park,Michael Johnson,2022,4210,7,No
+S0125,RetailChain Store 125,West,Exeter,Retail Park,Sarah Taylor,2008,3255,11,Yes
+S0126,RetailChain Store 126,West,Bath,Mall,Michael Johnson,2017,2020,48,Yes
+S0127,RetailChain Store 127,South,Southampton,Online Fulfilment,Emma Brown,2008,1529,38,No
+S0128,RetailChain Store 128,South,London,Online Fulfilment,Emma Brown,2006,1084,75,Yes
+S0129,RetailChain Store 129,East,Cambridge,Online Fulfilment,John Smith,2015,1880,37,No
+S0130,RetailChain Store 130,North,Leeds,Online Fulfilment,Emma Brown,2007,3018,50,No
+S0131,RetailChain Store 131,East,Cambridge,Mall,John Smith,2004,1340,32,Yes
+S0132,RetailChain Store 132,West,Bristol,Mall,Emma Brown,2011,2598,56,Yes
+S0133,RetailChain Store 133,East,Norwich,Retail Park,Michael Johnson,2005,1371,37,Yes
+S0134,RetailChain Store 134,South,London,High Street,John Smith,2010,4104,40,Yes
+S0135,RetailChain Store 135,East,Ipswich,Retail Park,John Smith,2004,904,44,Yes
+S0136,RetailChain Store 136,East,Ipswich,Retail Park,Emma Brown,2016,1500,67,Yes
+S0137,RetailChain Store 137,East,Norwich,Retail Park,David Wilson,2011,2686,5,Yes
+S0138,RetailChain Store 138,East,Ipswich,Mall,David Wilson,2009,2865,48,No
+S0139,RetailChain Store 139,West,Exeter,Online Fulfilment,Michael Johnson,2011,1749,60,Yes
+S0140,RetailChain Store 140,East,Norwich,Online Fulfilment,Michael Johnson,2015,1762,19,No
+S0141,RetailChain Store 141,East,Cambridge,High Street,David Wilson,2007,3133,49,Yes
+S0142,RetailChain Store 142,North,Liverpool,Mall,Emma Brown,2011,3490,50,No
+S0143,RetailChain Store 143,West,Bath,Online Fulfilment,Sarah Taylor,2022,3916,47,No
+S0144,RetailChain Store 144,South,London,High Street,David Wilson,2000,899,15,Yes
+S0145,RetailChain Store 145,East,Ipswich,Online Fulfilment,Emma Brown,2002,2068,80,No
+S0146,RetailChain Store 146,South,Southampton,High Street,Emma Brown,2019,2446,16,Yes
+S0147,RetailChain Store 147,South,London,Online Fulfilment,Emma Brown,2021,3079,32,Yes
+S0148,RetailChain Store 148,North,Leeds,Retail Park,Sarah Taylor,2009,855,49,Yes
+S0149,RetailChain Store 149,South,Brighton,High Street,John Smith,2015,3442,64,Yes
+S0150,RetailChain Store 150,South,Southampton,High Street,Michael Johnson,2006,1658,23,Yes
+S0151,RetailChain Store 151,South,London,Online Fulfilment,Emma Brown,2001,2152,12,Yes
+S0152,RetailChain Store 152,South,Brighton,Retail Park,John Smith,2000,4163,75,Yes
+S0153,RetailChain Store 153,East,Ipswich,Online Fulfilment,Sarah Taylor,2022,1926,67,No
+S0154,RetailChain Store 154,North,Liverpool,Mall,Sarah Taylor,2021,2304,33,No
+S0155,RetailChain Store 155,East,Ipswich,High Street,David Wilson,2004,525,24,Yes
+S0156,RetailChain Store 156,North,Liverpool,Mall,Michael Johnson,2004,3442,58,No
+S0157,RetailChain Store 157,South,Brighton,Online Fulfilment,Sarah Taylor,2014,1760,74,Yes
+S0158,RetailChain Store 158,East,Norwich,Online Fulfilment,Michael Johnson,2006,3117,53,Yes
+S0159,RetailChain Store 159,North,Manchester,Mall,David Wilson,2012,576,20,Yes
+S0160,RetailChain Store 160,South,Brighton,Mall,Sarah Taylor,2003,3843,60,No
+S0161,RetailChain Store 161,North,Leeds,Retail Park,David Wilson,2002,1872,6,Yes
+S0162,RetailChain Store 162,North,Manchester,Mall,David Wilson,2000,4683,39,No
+S0163,RetailChain Store 163,East,Ipswich,High Street,Michael Johnson,2019,4271,59,Yes
+S0164,RetailChain Store 164,East,Norwich,Retail Park,Michael Johnson,2004,2918,48,No
+S0165,RetailChain Store 165,East,Ipswich,High Street,John Smith,2003,3849,47,No
+S0166,RetailChain Store 166,East,Ipswich,Retail Park,Michael Johnson,2015,1869,24,Yes
+S0167,RetailChain Store 167,West,Bath,Retail Park,John Smith,2007,1554,38,No
+S0168,RetailChain Store 168,East,Ipswich,Mall,David Wilson,2002,1278,80,Yes
+S0169,RetailChain Store 169,South,Brighton,Mall,Michael Johnson,2017,4272,9,No
+S0170,RetailChain Store 170,West,Bath,High Street,Sarah Taylor,2019,1876,50,No
+S0171,RetailChain Store 171,North,Manchester,Online Fulfilment,Michael Johnson,2003,658,33,No
+S0172,RetailChain Store 172,South,London,Mall,Michael Johnson,2003,4545,15,Yes
+S0173,RetailChain Store 173,North,Liverpool,Retail Park,John Smith,2020,5000,67,Yes
+S0174,RetailChain Store 174,South,Brighton,Online Fulfilment,David Wilson,2002,3191,7,No
+S0175,RetailChain Store 175,East,Ipswich,Online Fulfilment,Emma Brown,2017,3052,52,Yes
+S0176,RetailChain Store 176,East,Cambridge,Retail Park,Emma Brown,2010,1514,79,Yes
+S0177,RetailChain Store 177,North,Leeds,Retail Park,John Smith,2017,2763,44,Yes
+S0178,RetailChain Store 178,North,Liverpool,Mall,David Wilson,2012,1172,36,Yes
+S0179,RetailChain Store 179,South,Brighton,Retail Park,Sarah Taylor,2012,2447,58,No
+S0180,RetailChain Store 180,West,Bristol,Online Fulfilment,David Wilson,2013,2017,46,Yes
+S0181,RetailChain Store 181,West,Bristol,Retail Park,Emma Brown,2011,1181,22,No
+S0182,RetailChain Store 182,West,Bristol,Retail Park,Sarah Taylor,2013,1085,38,No
+S0183,RetailChain Store 183,South,Southampton,Online Fulfilment,Michael Johnson,2001,4764,63,Yes
+S0184,RetailChain Store 184,East,Cambridge,Online Fulfilment,David Wilson,2015,2687,63,No
+S0185,RetailChain Store 185,North,Leeds,Online Fulfilment,John Smith,2003,3757,61,Yes
+S0186,RetailChain Store 186,East,Norwich,Mall,Sarah Taylor,2001,4992,57,No
+S0187,RetailChain Store 187,North,Manchester,Online Fulfilment,David Wilson,2022,685,24,Yes
+S0188,RetailChain Store 188,South,Brighton,High Street,David Wilson,2022,2252,16,Yes
+S0189,RetailChain Store 189,South,London,Online Fulfilment,Sarah Taylor,2005,726,41,No
+S0190,RetailChain Store 190,West,Bristol,Retail Park,Sarah Taylor,2004,3164,37,No
+S0191,RetailChain Store 191,South,London,Mall,Sarah Taylor,2008,1018,57,Yes
+S0192,RetailChain Store 192,South,London,Online Fulfilment,Sarah Taylor,2003,4764,18,Yes
+S0193,RetailChain Store 193,North,Manchester,Online Fulfilment,John Smith,2016,4667,15,Yes
+S0194,RetailChain Store 194,East,Ipswich,Online Fulfilment,John Smith,2006,2756,67,No
+S0195,RetailChain Store 195,East,Cambridge,Online Fulfilment,John Smith,2022,4335,40,Yes
+S0196,RetailChain Store 196,North,Liverpool,High Street,John Smith,2009,545,70,Yes
+S0197,RetailChain Store 197,East,Norwich,High Street,Emma Brown,2012,2511,78,No
+S0198,RetailChain Store 198,East,Norwich,Online Fulfilment,Emma Brown,2014,3760,49,Yes
+S0199,RetailChain Store 199,North,Leeds,Retail Park,Emma Brown,2010,2430,31,Yes
+S0200,RetailChain Store 200,South,Brighton,Mall,Michael Johnson,2019,1378,71,No
+S0201,RetailChain Store 201,East,Cambridge,Online Fulfilment,John Smith,2022,4621,9,Yes
+S0202,RetailChain Store 202,West,Bristol,Mall,David Wilson,2017,3782,62,Yes
+S0203,RetailChain Store 203,North,Liverpool,Mall,Michael Johnson,2019,4803,9,No
+S0204,RetailChain Store 204,West,Bristol,Online Fulfilment,Sarah Taylor,2017,4878,48,Yes
+S0205,RetailChain Store 205,North,Leeds,Online Fulfilment,Michael Johnson,2004,3936,24,No
+S0206,RetailChain Store 206,East,Norwich,Mall,Michael Johnson,2011,763,11,No
+S0207,RetailChain Store 207,East,Cambridge,Online Fulfilment,David Wilson,2007,2258,72,Yes
+S0208,RetailChain Store 208,East,Norwich,High Street,John Smith,2011,2086,14,No
+S0209,RetailChain Store 209,North,Manchester,Mall,John Smith,2004,1050,10,Yes
+S0210,RetailChain Store 210,West,Bath,Mall,John Smith,2001,2208,17,Yes
+S0211,RetailChain Store 211,West,Bristol,Mall,Michael Johnson,2011,4213,51,No
+S0212,RetailChain Store 212,East,Ipswich,Online Fulfilment,Emma Brown,2020,4204,42,Yes
+S0213,RetailChain Store 213,East,Norwich,Mall,Sarah Taylor,2004,3323,79,No
+S0214,RetailChain Store 214,West,Bath,Retail Park,David Wilson,2015,3559,75,Yes
+S0215,RetailChain Store 215,East,Cambridge,Online Fulfilment,Michael Johnson,2012,3788,10,No
+S0216,RetailChain Store 216,North,Leeds,Mall,David Wilson,2013,4221,16,Yes
+S0217,RetailChain Store 217,South,Brighton,High Street,John Smith,2002,3499,34,Yes
+S0218,RetailChain Store 218,West,Bristol,Retail Park,John Smith,2015,3617,79,No
+S0219,RetailChain Store 219,South,London,High Street,John Smith,2009,1480,26,No
+S0220,RetailChain Store 220,North,Leeds,High Street,Michael Johnson,2018,3059,12,Yes
+S0221,RetailChain Store 221,North,Manchester,Online Fulfilment,Sarah Taylor,2018,986,36,No
+S0222,RetailChain Store 222,East,Norwich,Mall,David Wilson,2020,4145,41,No
+S0223,RetailChain Store 223,West,Exeter,High Street,David Wilson,2001,1921,77,No
+S0224,RetailChain Store 224,East,Norwich,Mall,Michael Johnson,2001,2525,68,No
+S0225,RetailChain Store 225,East,Norwich,Retail Park,John Smith,2009,2291,77,No
+S0226,RetailChain Store 226,East,Ipswich,Retail Park,Sarah Taylor,2013,2956,72,Yes
+S0227,RetailChain Store 227,East,Ipswich,Retail Park,Sarah Taylor,2004,897,9,No
+S0228,RetailChain Store 228,North,Liverpool,Online Fulfilment,Sarah Taylor,2022,1290,15,No
+S0229,RetailChain Store 229,East,Ipswich,Online Fulfilment,Emma Brown,2013,4036,49,Yes
+S0230,RetailChain Store 230,West,Bath,Mall,Sarah Taylor,2007,3114,13,Yes
+S0231,RetailChain Store 231,South,Brighton,Retail Park,Michael Johnson,2009,784,69,No
+S0232,RetailChain Store 232,West,Exeter,High Street,David Wilson,2020,2542,53,Yes
+S0233,RetailChain Store 233,West,Bath,Mall,John Smith,2004,2400,51,No
+S0234,RetailChain Store 234,South,London,Online Fulfilment,Michael Johnson,2006,4934,10,Yes
+S0235,RetailChain Store 235,East,Cambridge,Retail Park,John Smith,2001,1712,44,Yes
+S0236,RetailChain Store 236,North,Liverpool,Mall,Michael Johnson,2019,3995,65,Yes
+S0237,RetailChain Store 237,South,London,Mall,David Wilson,2002,4966,40,No
+S0238,RetailChain Store 238,East,Ipswich,High Street,John Smith,2013,2212,60,Yes
+S0239,RetailChain Store 239,West,Bath,Mall,Emma Brown,2002,2287,38,Yes
+S0240,RetailChain Store 240,East,Cambridge,Retail Park,David Wilson,2006,1211,40,Yes
+S0241,RetailChain Store 241,West,Exeter,Mall,Sarah Taylor,2009,2354,75,Yes
+S0242,RetailChain Store 242,North,Manchester,Retail Park,Michael Johnson,2012,911,27,Yes
+S0243,RetailChain Store 243,South,Southampton,Retail Park,Michael Johnson,2021,4004,45,No
+S0244,RetailChain Store 244,South,Brighton,Online Fulfilment,Emma Brown,2022,1390,41,No
+S0245,RetailChain Store 245,North,Liverpool,Retail Park,Sarah Taylor,2006,2866,50,Yes
+S0246,RetailChain Store 246,West,Exeter,Mall,David Wilson,2015,2234,6,Yes
+S0247,RetailChain Store 247,North,Liverpool,Retail Park,Michael Johnson,2008,1518,24,Yes
+S0248,RetailChain Store 248,East,Cambridge,Mall,David Wilson,2012,4189,70,No
+S0249,RetailChain Store 249,South,Southampton,Online Fulfilment,Emma Brown,2020,3694,15,Yes
+S0250,RetailChain Store 250,East,Cambridge,Mall,John Smith,2015,4316,35,No
+S0251,RetailChain Store 251,South,London,High Street,Sarah Taylor,2014,3813,22,No
+S0252,RetailChain Store 252,West,Bristol,Retail Park,Emma Brown,2013,4528,59,Yes
+S0253,RetailChain Store 253,East,Norwich,High Street,Michael Johnson,2020,2703,64,No
+S0254,RetailChain Store 254,North,Liverpool,Retail Park,David Wilson,2010,2042,57,No
+S0255,RetailChain Store 255,South,Brighton,Retail Park,John Smith,2009,4130,19,No
+S0256,RetailChain Store 256,South,Southampton,High Street,Sarah Taylor,2007,1531,71,Yes
+S0257,RetailChain Store 257,West,Bristol,High Street,John Smith,2011,4430,27,Yes
+S0258,RetailChain Store 258,North,Leeds,Retail Park,Sarah Taylor,2013,1238,7,No
+S0259,RetailChain Store 259,South,Southampton,High Street,Emma Brown,2002,2447,26,Yes
+S0260,RetailChain Store 260,North,Manchester,High Street,John Smith,2006,4059,72,Yes
+S0261,RetailChain Store 261,South,London,Mall,David Wilson,2014,3644,31,No
+S0262,RetailChain Store 262,East,Norwich,High Street,Michael Johnson,2003,2578,60,No
+S0263,RetailChain Store 263,North,Manchester,Mall,David Wilson,2010,2708,55,Yes
+S0264,RetailChain Store 264,South,Brighton,High Street,Sarah Taylor,2020,2626,6,No
+S0265,RetailChain Store 265,East,Norwich,Online Fulfilment,Emma Brown,2010,3105,45,Yes
+S0266,RetailChain Store 266,West,Bath,Mall,John Smith,2009,4893,45,No
+S0267,RetailChain Store 267,East,Cambridge,Mall,David Wilson,2019,1683,20,No
+S0268,RetailChain Store 268,North,Manchester,Online Fulfilment,Emma Brown,2001,4477,22,Yes
+S0269,RetailChain Store 269,East,Cambridge,High Street,Emma Brown,2004,660,28,No
+S0270,RetailChain Store 270,North,Manchester,High Street,Emma Brown,2004,1185,42,Yes
+S0271,RetailChain Store 271,South,Southampton,Mall,John Smith,2018,1754,68,No
+S0272,RetailChain Store 272,West,Bath,Online Fulfilment,John Smith,2013,2177,32,No
+S0273,RetailChain Store 273,East,Cambridge,High Street,John Smith,2010,4383,46,No
+S0274,RetailChain Store 274,West,Bristol,Online Fulfilment,Michael Johnson,2015,1718,41,Yes
+S0275,RetailChain Store 275,South,Brighton,High Street,Michael Johnson,2012,2873,34,No
+S0276,RetailChain Store 276,East,Cambridge,Retail Park,Sarah Taylor,2012,2506,24,Yes
+S0277,RetailChain Store 277,East,Cambridge,Mall,Sarah Taylor,2020,1551,53,Yes
+S0278,RetailChain Store 278,West,Bristol,Mall,David Wilson,2018,3322,37,No
+S0279,RetailChain Store 279,East,Norwich,High Street,Emma Brown,2022,1247,70,Yes
+S0280,RetailChain Store 280,North,Manchester,High Street,Michael Johnson,2004,1053,11,No
+S0281,RetailChain Store 281,West,Bath,High Street,Sarah Taylor,2008,1695,73,No
+S0282,RetailChain Store 282,North,Manchester,Retail Park,Michael Johnson,2021,1457,29,No
+S0283,RetailChain Store 283,East,Ipswich,High Street,Sarah Taylor,2008,2908,70,No
+S0284,RetailChain Store 284,East,Norwich,Retail Park,David Wilson,2002,888,58,Yes
+S0285,RetailChain Store 285,East,Norwich,Online Fulfilment,David Wilson,2019,4787,10,No
+S0286,RetailChain Store 286,South,Southampton,High Street,Emma Brown,2022,2262,50,No
+S0287,RetailChain Store 287,East,Norwich,High Street,Sarah Taylor,2010,1913,33,Yes
+S0288,RetailChain Store 288,East,Ipswich,Mall,Michael Johnson,2013,2687,48,No
+S0289,RetailChain Store 289,West,Bristol,High Street,Michael Johnson,2021,3376,75,Yes
+S0290,RetailChain Store 290,South,Southampton,High Street,Emma Brown,2013,3490,58,Yes
+S0291,RetailChain Store 291,North,Liverpool,Mall,David Wilson,2004,2729,21,Yes
+S0292,RetailChain Store 292,South,Brighton,Mall,Emma Brown,2017,1843,44,Yes
+S0293,RetailChain Store 293,West,Exeter,Mall,Sarah Taylor,2011,1492,22,No
+S0294,RetailChain Store 294,North,Leeds,Retail Park,Michael Johnson,2010,2403,6,No
+S0295,RetailChain Store 295,South,London,Mall,Emma Brown,2022,988,15,No
+S0296,RetailChain Store 296,East,Norwich,High Street,John Smith,2017,1360,16,Yes
+S0297,RetailChain Store 297,West,Bristol,High Street,Sarah Taylor,2011,2860,12,No
+S0298,RetailChain Store 298,South,Brighton,High Street,Michael Johnson,2021,536,58,Yes
+S0299,RetailChain Store 299,West,Bath,Retail Park,Emma Brown,2005,3327,39,Yes
+S0300,RetailChain Store 300,West,Bath,High Street,Michael Johnson,2021,2222,14,No
+S0301,RetailChain Store 301,West,Bath,Retail Park,Emma Brown,2012,855,79,Yes
+S0302,RetailChain Store 302,West,Bath,High Street,Emma Brown,2011,3153,38,Yes
+S0303,RetailChain Store 303,South,London,Online Fulfilment,John Smith,2004,2139,79,Yes
+S0304,RetailChain Store 304,North,Leeds,Mall,Sarah Taylor,2020,1129,78,No
+S0305,RetailChain Store 305,East,Norwich,Online Fulfilment,John Smith,2020,710,67,No
+S0306,RetailChain Store 306,North,Liverpool,Retail Park,John Smith,2008,1959,62,Yes
+S0307,RetailChain Store 307,North,Liverpool,Retail Park,Emma Brown,2020,707,35,Yes
+S0308,RetailChain Store 308,East,Norwich,Retail Park,David Wilson,2018,4249,63,Yes
+S0309,RetailChain Store 309,South,Brighton,Retail Park,Emma Brown,2002,2005,45,Yes
+S0310,RetailChain Store 310,South,Brighton,High Street,Michael Johnson,2015,4578,48,No
+S0311,RetailChain Store 311,North,Leeds,Retail Park,David Wilson,2021,3953,55,No
+S0312,RetailChain Store 312,South,Southampton,High Street,John Smith,2016,4994,59,Yes
+S0313,RetailChain Store 313,West,Bristol,Online Fulfilment,Sarah Taylor,2016,639,55,No
+S0314,RetailChain Store 314,East,Ipswich,Mall,Sarah Taylor,2000,1043,42,Yes
+S0315,RetailChain Store 315,West,Bath,Retail Park,Emma Brown,2009,3869,9,Yes
+S0316,RetailChain Store 316,North,Leeds,Retail Park,Emma Brown,2015,2937,22,No
+S0317,RetailChain Store 317,East,Norwich,Mall,David Wilson,2018,2506,21,Yes
+S0318,RetailChain Store 318,South,London,High Street,Michael Johnson,2007,550,39,No
+S0319,RetailChain Store 319,West,Bath,Online Fulfilment,David Wilson,2000,1206,59,No
+S0320,RetailChain Store 320,North,Leeds,Retail Park,Emma Brown,2012,4963,27,Yes
+S0321,RetailChain Store 321,North,Liverpool,Online Fulfilment,Sarah Taylor,2020,4504,29,Yes
+S0322,RetailChain Store 322,South,Southampton,Mall,Michael Johnson,2002,2415,53,No
+S0323,RetailChain Store 323,East,Cambridge,Mall,Emma Brown,2013,3594,71,Yes
+S0324,RetailChain Store 324,North,Liverpool,Mall,Emma Brown,2016,4515,40,No
+S0325,RetailChain Store 325,West,Exeter,Retail Park,Sarah Taylor,2010,2717,68,No
+S0326,RetailChain Store 326,South,Brighton,High Street,Michael Johnson,2004,3449,23,Yes
+S0327,RetailChain Store 327,North,Leeds,High Street,Michael Johnson,2018,4030,79,Yes
+S0328,RetailChain Store 328,North,Manchester,Retail Park,Sarah Taylor,2004,4780,5,No
+S0329,RetailChain Store 329,East,Ipswich,High Street,Emma Brown,2008,4115,78,Yes
+S0330,RetailChain Store 330,West,Bristol,Mall,David Wilson,2021,4616,57,Yes
+S0331,RetailChain Store 331,North,Manchester,Retail Park,David Wilson,2013,2709,15,Yes
+S0332,RetailChain Store 332,East,Ipswich,Retail Park,John Smith,2004,4889,47,No
+S0333,RetailChain Store 333,South,Southampton,Mall,Sarah Taylor,2002,3028,31,Yes
+S0334,RetailChain Store 334,East,Cambridge,High Street,Michael Johnson,2017,2588,80,Yes
+S0335,RetailChain Store 335,East,Ipswich,High Street,Emma Brown,2010,1933,16,No
+S0336,RetailChain Store 336,North,Liverpool,Retail Park,Emma Brown,2017,2444,51,No
+S0337,RetailChain Store 337,North,Liverpool,High Street,John Smith,2012,1227,55,No
+S0338,RetailChain Store 338,South,London,High Street,Michael Johnson,2013,2768,10,No
+S0339,RetailChain Store 339,North,Manchester,Online Fulfilment,John Smith,2021,2449,72,Yes
+S0340,RetailChain Store 340,North,Leeds,Online Fulfilment,David Wilson,2002,3974,13,Yes
+S0341,RetailChain Store 341,West,Bristol,High Street,John Smith,2000,2246,8,Yes
+S0342,RetailChain Store 342,North,Liverpool,Online Fulfilment,David Wilson,2003,3797,41,No
+S0343,RetailChain Store 343,South,London,Retail Park,Emma Brown,2017,601,15,Yes
+S0344,RetailChain Store 344,West,Bath,Retail Park,John Smith,2017,3588,29,No
+S0345,RetailChain Store 345,North,Manchester,High Street,Michael Johnson,2019,1958,26,No
+S0346,RetailChain Store 346,East,Ipswich,Online Fulfilment,Sarah Taylor,2012,3237,59,Yes
+S0347,RetailChain Store 347,West,Exeter,Mall,Michael Johnson,2010,4191,65,No
+S0348,RetailChain Store 348,South,Southampton,Retail Park,John Smith,2018,3287,20,No
+S0349,RetailChain Store 349,West,Bath,High Street,David Wilson,2013,1191,44,Yes
+S0350,RetailChain Store 350,North,Leeds,Online Fulfilment,Michael Johnson,2000,1356,6,No
+S0351,RetailChain Store 351,East,Cambridge,Mall,John Smith,2011,4779,18,Yes
+S0352,RetailChain Store 352,East,Norwich,Retail Park,Emma Brown,2001,2994,33,Yes
+S0353,RetailChain Store 353,North,Leeds,High Street,Emma Brown,2016,3077,56,Yes
+S0354,RetailChain Store 354,West,Bristol,Mall,Emma Brown,2020,701,30,Yes
+S0355,RetailChain Store 355,South,Brighton,High Street,Emma Brown,2007,690,20,Yes
+S0356,RetailChain Store 356,North,Liverpool,High Street,Emma Brown,2006,3960,21,Yes
+S0357,RetailChain Store 357,East,Cambridge,High Street,John Smith,2000,3399,78,Yes
+S0358,RetailChain Store 358,South,Southampton,Retail Park,John Smith,2014,3910,27,Yes
+S0359,RetailChain Store 359,East,Ipswich,Mall,Emma Brown,2007,3363,46,No
+S0360,RetailChain Store 360,South,Southampton,Mall,Sarah Taylor,2019,2470,14,Yes
+S0361,RetailChain Store 361,East,Ipswich,Online Fulfilment,David Wilson,2018,617,44,No
+S0362,RetailChain Store 362,South,London,Retail Park,John Smith,2014,1622,6,No
+S0363,RetailChain Store 363,East,Norwich,Retail Park,Michael Johnson,2000,3869,38,Yes
+S0364,RetailChain Store 364,West,Bristol,High Street,John Smith,2017,2544,62,No
+S0365,RetailChain Store 365,South,Southampton,Retail Park,Emma Brown,2006,3415,80,Yes
+S0366,RetailChain Store 366,North,Manchester,Online Fulfilment,Emma Brown,2017,3870,17,Yes
+S0367,RetailChain Store 367,South,Brighton,Online Fulfilment,Emma Brown,2008,1957,12,No
+S0368,RetailChain Store 368,West,Bath,High Street,Emma Brown,2002,732,44,Yes
+S0369,RetailChain Store 369,East,Cambridge,Retail Park,Sarah Taylor,2000,2848,42,No
+S0370,RetailChain Store 370,East,Ipswich,Online Fulfilment,Sarah Taylor,2000,3733,17,Yes
+S0371,RetailChain Store 371,South,Southampton,Mall,Emma Brown,2014,2707,73,No
+S0372,RetailChain Store 372,North,Manchester,Online Fulfilment,Emma Brown,2013,1058,13,No
+S0373,RetailChain Store 373,South,Brighton,High Street,Michael Johnson,2000,691,22,No
+S0374,RetailChain Store 374,East,Ipswich,Online Fulfilment,David Wilson,2005,2391,77,No
+S0375,RetailChain Store 375,West,Bath,Online Fulfilment,Sarah Taylor,2012,3202,56,No
+S0376,RetailChain Store 376,West,Bristol,Online Fulfilment,Sarah Taylor,2018,1128,41,No
+S0377,RetailChain Store 377,North,Leeds,Mall,John Smith,2022,962,17,No
+S0378,RetailChain Store 378,North,Manchester,Mall,Sarah Taylor,2019,1738,41,Yes
+S0379,RetailChain Store 379,South,London,High Street,Sarah Taylor,2020,2249,22,No
+S0380,RetailChain Store 380,East,Norwich,High Street,Michael Johnson,2015,816,12,No
+S0381,RetailChain Store 381,West,Exeter,Mall,John Smith,2015,3320,60,No
+S0382,RetailChain Store 382,North,Leeds,Retail Park,Michael Johnson,2001,3999,48,Yes
+S0383,RetailChain Store 383,West,Bristol,Retail Park,Emma Brown,2008,3103,21,Yes
+S0384,RetailChain Store 384,South,London,Mall,Emma Brown,2014,3876,10,Yes
+S0385,RetailChain Store 385,West,Bristol,High Street,Michael Johnson,2003,3851,63,No
+S0386,RetailChain Store 386,East,Norwich,Mall,Sarah Taylor,2001,2384,8,No
+S0387,RetailChain Store 387,West,Bath,High Street,Sarah Taylor,2021,3390,28,Yes
+S0388,RetailChain Store 388,East,Ipswich,Online Fulfilment,David Wilson,2016,3293,38,Yes
+S0389,RetailChain Store 389,West,Exeter,Mall,Sarah Taylor,2007,781,69,No
+S0390,RetailChain Store 390,West,Bristol,Online Fulfilment,John Smith,2009,667,69,Yes
+S0391,RetailChain Store 391,West,Exeter,High Street,David Wilson,2015,3378,12,Yes
+S0392,RetailChain Store 392,North,Leeds,Retail Park,John Smith,2014,3770,27,No
+S0393,RetailChain Store 393,West,Bath,Retail Park,Emma Brown,2005,4614,21,No
+S0394,RetailChain Store 394,South,London,Online Fulfilment,Sarah Taylor,2006,3095,31,No
+S0395,RetailChain Store 395,South,London,High Street,Michael Johnson,2022,2596,20,No
+S0396,RetailChain Store 396,North,Liverpool,Online Fulfilment,Sarah Taylor,2015,3916,18,Yes
+S0397,RetailChain Store 397,East,Ipswich,Online Fulfilment,Michael Johnson,2000,3763,7,Yes
+S0398,RetailChain Store 398,South,Southampton,Mall,Michael Johnson,2010,1669,52,No
+S0399,RetailChain Store 399,North,Liverpool,Mall,David Wilson,2006,3815,53,No
+S0400,RetailChain Store 400,North,Manchester,High Street,Michael Johnson,2000,1587,28,Yes
+S0401,RetailChain Store 401,South,Southampton,Mall,David Wilson,2020,1325,66,No
+S0402,RetailChain Store 402,West,Bath,High Street,Sarah Taylor,2021,1208,18,Yes
+S0403,RetailChain Store 403,West,Bath,Retail Park,Michael Johnson,2015,1405,59,No
+S0404,RetailChain Store 404,North,Leeds,Retail Park,John Smith,2003,4851,60,No
+S0405,RetailChain Store 405,East,Ipswich,Mall,John Smith,2019,3875,42,No
+S0406,RetailChain Store 406,East,Ipswich,Mall,John Smith,2003,698,24,No
+S0407,RetailChain Store 407,East,Ipswich,High Street,Emma Brown,2017,2060,26,Yes
+S0408,RetailChain Store 408,West,Exeter,Retail Park,Michael Johnson,2018,3563,56,Yes
+S0409,RetailChain Store 409,South,London,Mall,David Wilson,2013,2645,12,No
+S0410,RetailChain Store 410,West,Bath,Online Fulfilment,John Smith,2004,4643,28,Yes
+S0411,RetailChain Store 411,East,Ipswich,Retail Park,John Smith,2005,3994,11,Yes
+S0412,RetailChain Store 412,West,Bristol,Online Fulfilment,David Wilson,2012,2927,42,No
+S0413,RetailChain Store 413,North,Liverpool,Retail Park,Sarah Taylor,2005,4407,35,Yes
+S0414,RetailChain Store 414,South,London,Mall,Emma Brown,2022,3187,32,Yes
+S0415,RetailChain Store 415,North,Liverpool,Online Fulfilment,Michael Johnson,2005,528,46,Yes
+S0416,RetailChain Store 416,East,Norwich,High Street,Michael Johnson,2010,3630,13,No
+S0417,RetailChain Store 417,West,Bath,Mall,John Smith,2022,4701,12,No
+S0418,RetailChain Store 418,East,Ipswich,High Street,David Wilson,2016,622,10,Yes
+S0419,RetailChain Store 419,South,Brighton,Mall,Sarah Taylor,2012,2559,56,No
+S0420,RetailChain Store 420,North,Leeds,High Street,Sarah Taylor,2005,1202,60,Yes
+S0421,RetailChain Store 421,South,Southampton,Mall,David Wilson,2002,4294,60,No
+S0422,RetailChain Store 422,South,Brighton,Mall,Emma Brown,2001,3920,61,Yes
+S0423,RetailChain Store 423,South,Brighton,Mall,David Wilson,2004,2084,41,No
+S0424,RetailChain Store 424,West,Exeter,Online Fulfilment,John Smith,2020,1349,65,Yes
+S0425,RetailChain Store 425,North,Leeds,Online Fulfilment,Sarah Taylor,2000,1867,66,No
+S0426,RetailChain Store 426,East,Cambridge,High Street,David Wilson,2014,1890,12,No
+S0427,RetailChain Store 427,West,Bristol,Mall,Michael Johnson,2021,4588,66,Yes
+S0428,RetailChain Store 428,South,Brighton,Retail Park,Emma Brown,2017,3829,14,Yes
+S0429,RetailChain Store 429,East,Norwich,Mall,David Wilson,2021,3597,34,No
+S0430,RetailChain Store 430,South,Southampton,Mall,David Wilson,2007,3818,22,No
+S0431,RetailChain Store 431,North,Liverpool,Online Fulfilment,John Smith,2013,3460,41,No
+S0432,RetailChain Store 432,South,Brighton,Retail Park,Michael Johnson,2000,549,64,Yes
+S0433,RetailChain Store 433,East,Cambridge,Mall,Sarah Taylor,2011,1421,66,No
+S0434,RetailChain Store 434,West,Exeter,Retail Park,Michael Johnson,2004,4122,50,Yes
+S0435,RetailChain Store 435,North,Manchester,High Street,John Smith,2021,4489,38,Yes
+S0436,RetailChain Store 436,South,Southampton,Online Fulfilment,Emma Brown,2018,2048,63,Yes
+S0437,RetailChain Store 437,South,London,Online Fulfilment,David Wilson,2009,1434,45,Yes
+S0438,RetailChain Store 438,South,Southampton,Retail Park,Michael Johnson,2004,4597,33,Yes
+S0439,RetailChain Store 439,East,Norwich,High Street,Emma Brown,2004,2064,12,Yes
+S0440,RetailChain Store 440,South,Brighton,High Street,John Smith,2017,4133,69,No
+S0441,RetailChain Store 441,North,Leeds,Mall,John Smith,2010,1724,71,Yes
+S0442,RetailChain Store 442,East,Cambridge,Online Fulfilment,Emma Brown,2020,4859,9,Yes
+S0443,RetailChain Store 443,West,Exeter,Retail Park,Sarah Taylor,2005,4405,52,No
+S0444,RetailChain Store 444,West,Exeter,Mall,John Smith,2013,1838,35,Yes
+S0445,RetailChain Store 445,South,Brighton,High Street,Emma Brown,2016,3523,40,Yes
+S0446,RetailChain Store 446,North,Leeds,Online Fulfilment,Michael Johnson,2008,3567,69,Yes
+S0447,RetailChain Store 447,East,Norwich,High Street,Michael Johnson,2011,1921,15,No
+S0448,RetailChain Store 448,South,Southampton,Mall,John Smith,2017,4921,24,No
+S0449,RetailChain Store 449,West,Bristol,Mall,Emma Brown,2001,3506,31,No
+S0450,RetailChain Store 450,South,Southampton,High Street,David Wilson,2017,2319,11,Yes
+S0451,RetailChain Store 451,East,Ipswich,High Street,Michael Johnson,2009,2521,21,No
+S0452,RetailChain Store 452,South,Southampton,Mall,David Wilson,2016,4307,53,No
+S0453,RetailChain Store 453,South,Southampton,Online Fulfilment,Sarah Taylor,2009,639,35,No
+S0454,RetailChain Store 454,South,Southampton,Retail Park,Michael Johnson,2017,4979,31,No
+S0455,RetailChain Store 455,South,Southampton,Mall,Sarah Taylor,2005,3756,74,No
+S0456,RetailChain Store 456,West,Bristol,High Street,Emma Brown,2020,1849,15,Yes
+S0457,RetailChain Store 457,North,Liverpool,Online Fulfilment,Michael Johnson,2005,4480,44,No
+S0458,RetailChain Store 458,West,Bristol,High Street,Michael Johnson,2014,3847,20,No
+S0459,RetailChain Store 459,West,Exeter,Mall,Michael Johnson,2002,3373,74,No
+S0460,RetailChain Store 460,West,Exeter,Online Fulfilment,Michael Johnson,2002,4002,62,No
+S0461,RetailChain Store 461,West,Bristol,Retail Park,Sarah Taylor,2000,4919,78,Yes
+S0462,RetailChain Store 462,South,Brighton,Mall,John Smith,2021,756,43,No
+S0463,RetailChain Store 463,South,London,Mall,John Smith,2012,544,51,Yes
+S0464,RetailChain Store 464,South,Southampton,Retail Park,Michael Johnson,2001,2456,42,Yes
+S0465,RetailChain Store 465,South,London,High Street,Emma Brown,2005,1454,29,Yes
+S0466,RetailChain Store 466,North,Leeds,Mall,John Smith,2020,1107,37,Yes
+S0467,RetailChain Store 467,South,Southampton,Online Fulfilment,David Wilson,2019,3579,43,No
+S0468,RetailChain Store 468,North,Leeds,High Street,David Wilson,2011,4399,55,No
+S0469,RetailChain Store 469,West,Exeter,Mall,David Wilson,2017,5000,66,Yes
+S0470,RetailChain Store 470,South,Brighton,High Street,David Wilson,2012,3342,78,Yes
+S0471,RetailChain Store 471,East,Norwich,Online Fulfilment,Emma Brown,2002,4468,31,No
+S0472,RetailChain Store 472,West,Bath,Retail Park,Michael Johnson,2021,4934,19,Yes
+S0473,RetailChain Store 473,West,Bath,Mall,Sarah Taylor,2005,3420,37,Yes
+S0474,RetailChain Store 474,East,Cambridge,High Street,Sarah Taylor,2008,3250,12,Yes
+S0475,RetailChain Store 475,North,Manchester,Online Fulfilment,David Wilson,2018,1835,77,No
+S0476,RetailChain Store 476,East,Cambridge,High Street,Emma Brown,2006,647,76,Yes
+S0477,RetailChain Store 477,South,Brighton,High Street,Emma Brown,2020,4843,18,Yes
+S0478,RetailChain Store 478,North,Leeds,Retail Park,Michael Johnson,2004,3370,77,No
+S0479,RetailChain Store 479,West,Exeter,Online Fulfilment,Sarah Taylor,2001,2180,51,Yes
+S0480,RetailChain Store 480,South,London,Mall,John Smith,2021,778,44,No
+S0481,RetailChain Store 481,South,Brighton,Retail Park,Emma Brown,2008,4943,46,No
+S0482,RetailChain Store 482,East,Ipswich,Mall,David Wilson,2009,1055,77,No
+S0483,RetailChain Store 483,South,Southampton,Mall,Michael Johnson,2014,4003,69,No
+S0484,RetailChain Store 484,West,Bath,Mall,John Smith,2018,1308,52,No
+S0485,RetailChain Store 485,South,Brighton,Online Fulfilment,Michael Johnson,2008,4818,14,No
+S0486,RetailChain Store 486,North,Manchester,Mall,David Wilson,2017,2001,6,No
+S0487,RetailChain Store 487,South,Southampton,Mall,David Wilson,2020,3100,48,Yes
+S0488,RetailChain Store 488,South,London,High Street,Emma Brown,2021,1466,6,No
+S0489,RetailChain Store 489,North,Liverpool,Retail Park,Michael Johnson,2020,4013,40,No
+S0490,RetailChain Store 490,North,Leeds,Online Fulfilment,Emma Brown,2007,3963,28,Yes
+S0491,RetailChain Store 491,East,Ipswich,Retail Park,David Wilson,2002,4166,59,No
+S0492,RetailChain Store 492,South,Southampton,Online Fulfilment,Michael Johnson,2012,4959,47,Yes
+S0493,RetailChain Store 493,West,Exeter,Online Fulfilment,Michael Johnson,2009,4325,37,No
+S0494,RetailChain Store 494,East,Norwich,Mall,Emma Brown,2015,1127,45,No
+S0495,RetailChain Store 495,South,London,Mall,Michael Johnson,2020,1872,35,Yes
+S0496,RetailChain Store 496,South,Southampton,Mall,Sarah Taylor,2019,4939,76,Yes
+S0497,RetailChain Store 497,North,Liverpool,Mall,David Wilson,2007,1953,9,No
+S0498,RetailChain Store 498,North,Manchester,Online Fulfilment,Sarah Taylor,2021,1281,47,No
+S0499,RetailChain Store 499,North,Manchester,Online Fulfilment,Michael Johnson,2006,1616,11,Yes
+S0500,RetailChain Store 500,West,Exeter,High Street,Michael Johnson,2017,2372,69,Yes
